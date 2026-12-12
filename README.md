@@ -5,10 +5,11 @@ GitHub 网页端简体中文汉化的 Manifest V3 未打包浏览器扩展。内
 ## 安装方式（Edge / Chromium）
 
 1. 下载或克隆本仓库到本地；
-2. 在地址栏打开 `edge://extensions`（Chrome 为 `chrome://extensions`）；
-3. 打开右下角「开发人员模式」；
-4. 点击「加载解压缩的扩展」，选择包含 `manifest.json` 的目录；
-5. 刷新 GitHub 页面即可生效；若仍旧版，完全退出浏览器后重开。
+2. 在地址栏打开 `edge://extensions`
+3. ；
+4. 打开右下角「开发人员模式」；
+5. 点击「加载解压缩的扩展」，选择包含 `manifest.json` 的目录；
+6. 刷新 GitHub 页面即可生效；若仍旧版，完全退出浏览器后重开。
 
 ## 目录结构
 
